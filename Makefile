@@ -1,5 +1,5 @@
 IMAGE ?= clinic-frontend
-PORT ?= 8080
+PORT ?= 8081
 NETWORK ?= clinic
 API_UPSTREAM ?= http://clinic_api:8000
 
